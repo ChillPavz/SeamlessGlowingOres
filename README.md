@@ -153,11 +153,13 @@ names, so there is no orientation ambiguity to resolve by experiment.
 The file is version agnostic, so this is a tagging decision rather than a build one, and it can be
 widened later without touching the zip.
 
-**Tag 1.21.x, 26.1.x, 26.2 and 26.3.** That is roughly three quarters of the audience by Modrinth
+**Tag 1.21.x, 26.1.x, 26.2, 26.3 and 26.4.** That is roughly three quarters of the audience by Modrinth
 download share (Fabric API: 1.21.x 52%, 26.1.x 18%, 26.2 4%) and it is the range with no caveats at
 all. 26.3 needed no change to the file: its client jar reads the same pack metadata fields as 26.2,
 so `min_format` 15 and `max_format` 999 already cover its resource format 97.1, and Fusion 1.3.15
-supports 26.3 on Fabric and NeoForge.
+supports 26.3 on Fabric and NeoForge. 26.4 needed no change either: the glow, the outline and the
+Respackopts switches were checked in a 26.4 client on Fabric and NeoForge with Fusion 1.3.17,
+Respackopts 26.4.0 and LibJF 26.4.1.
 
 **1.20.x is about 16 to 20%, and 1.20.1 alone is 15%, but it comes with two.** On Fabric there it
 needs Indium or nothing renders, and the Indium render path flickers. Worth adding later with both

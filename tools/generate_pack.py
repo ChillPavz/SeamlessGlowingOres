@@ -1200,7 +1200,7 @@ BLOCKSTATE_GLOW = {
         content={"variants": {"": [{"model": "clutter:block/onyx_ore"}, {"model": "clutter:block/onyx_ore2"}]}},
         models={"clutter:block/onyx_ore": ("onyx_overlay", "all"), "clutter:block/onyx_ore2": ("onyx_overlay2", "all")}),
     "simpleores_basalt_onyx": dict(
-        art="simpleores", jars=["simpleores-2.2.5-1.20.1-fabric.jar", "simpleores-2.2.5-26.3-neoforge.jar"],
+        art="simpleores", jars=["simpleores@1.20.1@fabric", "simpleores@26.3@neoforge"],
         blockstate="assets/simpleores/blockstates/basalt_onyx_ore.json",
         content={"variants": {"": {"model": "simpleores:block/basalt_onyx_ore"}}},
         models={"simpleores:block/basalt_onyx_ore": ("onyx_overlay_basalt_side", "sides")}),
@@ -2183,13 +2183,27 @@ def build_whole_block_glow(out_dir, tex_dir):
 SALT_BLOCKSTATE = "assets/meadow/blockstates/alpine_salt_ore.json"
 SALT_ERAS = {
     # era: (the Meadow jar these were read from, [(Meadow's model, our overlay in overlays/published/meadow)])
-    "legacy": ("letsdo-meadow-forge-1.3.25.jar",
+    "legacy": ("meadow@1.20.1@forge",
                [("meadow:block/alpine_salt_ore_1", "alpine_salt_overlay_1_old"),
                 ("meadow:block/alpine_salt_ore_2", "alpine_salt_overlay_2_old")]),
-    "current": ("letsdo-meadow-neoforge-1.4.8.jar",
+    "current": ("meadow@1.21.1@neoforge",
                 [("meadow:block/alpine_salt_ore_0", "alpine_salt_overlay_0"),
                  ("meadow:block/alpine_salt_ore_1", "alpine_salt_overlay_1")]),
 }
+
+
+def library_jar(jars, spec):
+    """A jar beside the pack: `mod@mc@loader` picked from the jar library (references/jars links into its hidden
+    index, so the library is its parent), or a plain file name in references/jars. None when absent."""
+    if "@" in spec:
+        try:
+            import jarpick
+            mod, mc, loader = spec.split("@")
+            return jarpick.Library(os.path.dirname(os.path.realpath(jars))).pick(mod, mc, (loader,))
+        except (OSError, ValueError):
+            return None
+    path = os.path.join(jars, spec)
+    return path if os.path.exists(path) else None
 
 
 def verify_salt_against_meadow():
@@ -2205,9 +2219,9 @@ def verify_salt_against_meadow():
     if len(SALT_ERAS["legacy"][1]) != len(SALT_ERAS["current"][1]):
         sys.exit("SALT_ERAS: both eras must list the same number of variants, one blockstate serves both")
     for era, (jar, entries) in SALT_ERAS.items():
-        path = os.path.join(jars, jar)
-        if not os.path.exists(path):
-            print(f"  -- {jar} is not in references/jars: the {era} salt override was not re-verified")
+        path = library_jar(jars, jar)
+        if not path:
+            print(f"  -- {jar} is not in the jar library: the {era} salt override was not re-verified")
             continue
         with zipfile.ZipFile(path) as z:
             listed = json.loads(z.read("assets/meadow/blockstates/alpine_salt_ore.json")).get("variants", {}).get("")
@@ -2231,9 +2245,9 @@ def verify_blockstate_glow():
     jars = os.path.normpath(os.path.join(root(), "..", "references", "jars"))
     for name, spec in BLOCKSTATE_GLOW.items():
         for jar in spec["jars"]:
-            path = os.path.join(jars, jar)
-            if not os.path.exists(path):
-                print(f"  -- {jar} is not in references/jars: {name} was not re-verified")
+            path = library_jar(jars, jar)
+            if not path:
+                print(f"  -- {jar} is not in the jar library: {name} was not re-verified")
                 continue
             with zipfile.ZipFile(path) as z:
                 listed = json.loads(z.read(spec["blockstate"]))
