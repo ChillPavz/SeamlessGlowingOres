@@ -1176,6 +1176,141 @@ _ore_mod_family("tdv_cinnabar", "the deep void", "the_deep_void", ["cinnabar_ore
 _ore_mod_family("tdv_dark_steel", "the deep void", "the_deep_void", ["dark_steel_ore"], "dark_steel")
 
 
+# THE DECEMBER 2026 BATCH (11 Dec 2026). Block ids and models read from each mod's jars; every overlay matched pixel
+# for pixel to the textures it was drawn from. Textures that name no block (Valoria's amethyst, Terramity's bismuth,
+# DivineRPG's andesite realmite, The Midnight's gold) are left unwired.
+
+# Buddycards: luminis, drawn apart in deepslate, one border.
+_split_family("bdc", "buddycards", "buddycards", "luminis", "buddycards_luminis")
+
+# Butchery: sulfur, one drawing for both stones.
+_ore_mod_family("btc_sulfur", "butchery", "butchery", ["sulfur_ore", "deepslate_sulfur_ore"], "sulfur", matrix="butchery_sulfur")
+
+# Create: Love and War: sulphur drawn apart in deepslate and the Nether, one border; tungsten in deepslate only.
+_split_family("clw", "create love and war", "createloveandwar", "sulphur", "createloveandwar_sulphur")
+_ore_mod_family("clw_nether_sulphur", "create love and war", "createloveandwar", ["nether_sulphur_ore"], "nether_sulphur",
+                border="sulphur", matrix="createloveandwar_nether_sulphur")
+_ore_mod_family("clw_tungsten", "create love and war", "createloveandwar", ["deepslate_tungsten_ore"], "deepslate_tungsten",
+                matrix="createloveandwar_tungsten")
+
+# Create Nuclear: four ores, one drawing each for both stones.
+for _o in ("lead", "nitrate", "thorium", "uranium"):
+    _ore_mod_family(f"cnu_{_o}", "create nuclear", "createnuclear", [f"{_o}_ore", f"deepslate_{_o}_ore"], _o,
+                    matrix=f"createnuclear_{_o}")
+
+# DarkBlades: one dark ore block for both stones.
+_ore_mod_family("dkb_dark", "darkblades", "darkblades", ["dark_ore"], "darkore", matrix="darkblades_dark")
+
+# DivineRPG: arlemite, realmite and rupee drawn apart in deepslate (its deepslate blocks end in _deepslate), torridite
+# and bloodgem in the Nether, and its dimensions' ores in their own stone.
+for _o in ("arlemite", "realmite", "rupee"):
+    _ore_mod_family(f"drp_{_o}", "divinerpg", "divinerpg", [f"{_o}_ore"], _o, matrix=f"divinerpg_{_o}",
+                    group=f"divinerpg_{_o}", hosts="shallow")
+    _ore_mod_family(f"drp_deepslate_{_o}", "divinerpg", "divinerpg", [f"{_o}_ore_deepslate"], _o, matrix=f"divinerpg_{_o}",
+                    group=f"divinerpg_{_o}", hosts="deep")
+    FAMILIES[f"drp_deepslate_{_o}"]["overlay_file"] = f"{_o}_overlay_deepslate"
+for _o in ("torridite", "bloodgem"):
+    _ore_mod_family(f"drp_{_o}", "divinerpg", "divinerpg", [f"{_o}_ore"], _o, matrix=f"divinerpg_{_o}")
+for _o in ("anthracite", "apalachia", "mortum", "oxdrite", "skythern", "wildwood", "scorchalt_eden", "twilight_eden"):
+    _ore_mod_family(f"drp_{_o}", "divinerpg", "divinerpg", [f"{_o}_ore"], _o)
+
+# Enlightend: irradium (drawn as uranium) and malachite in the End's rock; bismuth in patches of its own.
+_ore_mod_family("enl_irradium", "enlightend", "enlightened_end", ["irradium_ore"], "uranium", matrix="enlightend_irradium")
+_ore_mod_family("enl_malachite", "enlightend", "enlightened_end", ["malachite_ore"], "malachite", matrix="enlightend_malachite")
+_ore_mod_family("enl_bismuth", "enlightend", "enlightened_end", ["bismuth_ore"], "bismuth")
+
+# Fossils and Archeology: Revival: amber in stone.
+_ore_mod_family("fos_amber", "fossils and archeology revival", "fossil", ["amber_ore"], "amber", matrix="fossil_amber")
+
+# Samurai Dynasty: five ores, one drawing each for both stones (also under its old id, epicsamurai).
+for _o in ("jade", "aquamarine", "onyx", "ruby", "silver"):
+    _ore_mod_family(f"smd_{_o}", "samurai dynasty", "samurai_dynasty", [f"{_o}_ore", f"deepslate_{_o}_ore"], _o,
+                    matrix=f"samurai_dynasty_{_o}")
+    FAMILIES[f"smd_{_o}"]["targets"] += [f"epicsamurai:{_o}_ore", f"epicsamurai:deepslate_{_o}_ore"]
+
+# Survival Instinct: sulfur (one drawing for both stones) and steellium.
+_ore_mod_family("svi_sulfur", "survival instinct", "survival_instinct", ["sulfur_ore", "deepslate_sulfur_ore"], "sulfur",
+                matrix="survival_instinct_sulfur")
+_ore_mod_family("svi_steellium", "survival instinct", "survival_instinct", ["steellium_ore"], "steellium",
+                matrix="survival_instinct_steellium")
+
+# Terramity: one drawing per ore across its stones.
+for _o, _blocks, _stem in (("sapphire", ["sapphire_ore", "deepslate_sapphire_ore"], "sapphire"),
+                           ("topaz", ["topaz_ore", "deepslate_topaz_ore"], "topaz"),
+                           ("dimlite", ["deepslate_dimlite_ore"], "deepslate_dimlite"),
+                           ("iridium", ["deepslate_iridium_ore", "nether_iridium_ore", "end_iridium_ore"], "iridium"),
+                           ("ruby", ["nether_ruby_ore", "igneo_ruby_ore"], "ruby"),
+                           ("daemonium", ["daemonium_ore"], "daemonium"),
+                           ("onyx", ["end_onyx_ore"], "end_onyx")):
+    _ore_mod_family(f"trm_{_o}", "terramity", "terramity", _blocks, _stem, matrix=f"terramity_{_o}")
+_ore_mod_family("trm_iridescent", "terramity", "terramity", ["deepslate_iridescent_ore"], "deepslate_iridescent")
+_ore_mod_family("trm_profaned", "terramity", "terramity", ["profaned_ore"], "profaned")
+_ore_mod_family("trm_cosmilite", "terramity", "terramity", ["cosmic_ore"], "end_cosmilite")
+_ore_mod_family("trm_black_matter", "terramity", "terramity", ["bedrock_black_matter_ore", "decayed_black_matter_ore"],
+                "black_matter")
+
+# The Box of Horrors: spinel.
+_ore_mod_family("boh_spinel", "the box of horrors", "boh", ["spinel_ore_ore"], "spinelore", matrix="boh_spinel")
+
+# Valoria: ruby and sapphire, one drawing for both stones; its realm's ores. Amber picks one of eight models (two
+# drawings, mirrored, turned) and cobalt one of four (mirrored, turned): their glow goes through BLOCKSTATE_GLOW and
+# their outline through a border-only family. Seamless Ores' amber variants pick between the two drawings too
+# (SO_ALT_GLOW); its cobalt variants are drawn one way and glow as a family.
+for _o in ("ruby", "sapphire"):
+    _ore_mod_family(f"val_{_o}", "valoria", "valoria", [f"{_o}_ore", f"deepslate_{_o}_ore"], _o, matrix=f"valoria_{_o}")
+for _o in ("jade", "picrite_jade", "pyratite", "wicked_amethyst", "pearlium"):
+    _ore_mod_family(f"val_{_o}", "valoria", "valoria", [f"{_o}_ore"], _o)
+add_family("val_amber", art="valoria", border_file="amber_border", border_only=True,
+           targets=["valoria:amber_ore", "valoria:deepslate_amber_ore"], matrix="valoria_amber", group="valoria_amber")
+_ore_mod_family("val_cobalt_variants", "valoria", "valoria", [], "cobalt", matrix="valoria_cobalt", group="valoria_cobalt")
+add_family("val_cobalt", art="valoria", border_file="cobalt_border", border_only=True,
+           targets=["valoria:cobalt_ore", "valoria:deepslate_cobalt_ore"], group="valoria_cobalt")
+
+# Armageddon: voiderite in end stone, blooderite, and elvenite (deepslate only).
+_ore_mod_family("arm_voiderite", "armageddon", "armageddon_mod", ["voiderite_ore"], "voiderite", matrix="armageddon_voiderite")
+_ore_mod_family("arm_blooderite", "armageddon", "armageddon_mod", ["bloody_ore"], "blooderite")
+_ore_mod_family("arm_elvenite", "armageddon", "armageddon_mod", ["elvenite_ore"], "elvenite")
+
+# Sky's Overworld Netherite: its ore is a column, side and top drawn apart, one border. The top is a family of its
+# own that the side family reads for the up and down faces (top / top_of).
+_ore_mod_family("son_ancient_debris", "skys overworld netherite", "overworld_netherite_ore",
+                ["ancient_debris_ore", "deepslate_ancient_debris_ore"], "netheriteore",
+                matrix="overworld_netherite_ore_ancient_debris", group="son_ancient_debris")
+FAMILIES["son_ancient_debris"]["top"] = "son_ancient_debris_top"
+add_family("son_ancient_debris_top", art="skys overworld netherite", targets=[], overlay_file="netheriteore_top_overlay",
+           border_file="netheriteore_border", matrix=None, group="son_ancient_debris", top_of="son_ancient_debris")
+
+# SGO only: ores in their own dimensions' stone. Drawn as the game's ores, they join the game's families.
+# Astral Dimension
+FAMILIES["coal"]["targets"].append("astral_dimension:astral_coal_ore")
+FAMILIES["gold"]["targets"].append("astral_dimension:astral_gold_ore")
+FAMILIES["diamond"]["targets"].append("astral_dimension:harsh_diamond_ore")
+_ore_mod_family("ast_astranite", "astral dimension", "astral_dimension", ["astranite_ore"], "astranite")
+_ore_mod_family("ast_void", "astral dimension", "astral_dimension", ["void_ore", "harsh_void_ore"], "void")
+# Deep Aether
+_ore_mod_family("dae_skyjade", "deep aether", "deep_aether", ["skyjade_ore"], "skyjade")
+# Macabre
+for _block, _stem in (("abhorrent_ore", "abhorrentore"), ("blood_clot_ore", "bleedingstone"), ("fat_ore", "fattore"),
+                      ("ferrum_ore", "ironore"), ("plasma_ore", "plasmaore")):
+    _ore_mod_family(f"mcb_{_stem}", "macabre call of false prophets", "macabre", [_block], _stem)
+# The Midnight
+for _o in ("archaic", "dark_pearl", "ebonite", "nagrilite", "rendium", "tenebrum", "virilux"):
+    _ore_mod_family(f"mid_{_o}", "the midnight", "midnight", [f"{_o}_ore"], _o)
+# Mofu's Better End (meteorites)
+for _o in ("coal", "copper", "diamond", "gold", "iron", "lapis", "redstone"):
+    FAMILIES[_o]["targets"].append(f"mofus_better_end_:meteorite_{_o}_ore")
+_ore_mod_family("mfb_titanium", "mofus better end mofus broken constellation", "mofus_better_end_",
+                ["meteorite_titanium_ore"], "meteoritetitaniumore")
+_ore_mod_family("mfb_peridot", "mofus better end mofus broken constellation", "mofus_better_end_",
+                ["meteorite_peridot_ore"], "peridotore")
+# Nature's Spirit: its chert ores wear the game's specks, but coal is drawn its own way (owner), and joins the coal deposit.
+for _o in ("copper", "diamond", "emerald", "gold", "iron", "lapis", "redstone"):
+    FAMILIES[_o]["targets"].append(f"natures_spirit:chert_{_o}_ore")
+_ore_mod_family("nsp_chert_coal", "natures spirit", "natures_spirit", ["chert_coal_ore"], "chert_coal", group="vanilla_coal")
+# Randomium
+_ore_mod_family("rnd_randomium", "randomium ore", "randomium",
+                ["randomium_ore", "randomium_ore_deepslate", "randomium_ore_end"], "randomium")
+
 # BLOCKS WHOSE GLOW FOLLOWS THEIR OWN MODELS. Fusion appends one layer per BLOCK, so a block that picks one of two
 # models at random (Clutter's basalt sulphur and onyx), or one whose faces are not all ore (SimpleOres' basalt onyx: the
 # game's basalt top), cannot take a family's glow. Each is overridden as Meadow's alpine salt is: its blockstate copied
@@ -1199,6 +1334,35 @@ BLOCKSTATE_GLOW = {
         blockstate="assets/clutter/blockstates/onyx_ore.json",
         content={"variants": {"": [{"model": "clutter:block/onyx_ore"}, {"model": "clutter:block/onyx_ore2"}]}},
         models={"clutter:block/onyx_ore": ("onyx_overlay", "all"), "clutter:block/onyx_ore2": ("onyx_overlay2", "all")}),
+    # Valoria (11 Dec 2026): amber, two drawings, each model mirrored or not; the deepslate block names them the other
+    # way round (matched pixel for pixel). Cobalt: one drawing, mirrored or not.
+    "valoria_amber": dict(
+        art="valoria", jars=["Valoria-1.20.1-1.1.3.jar"], blockstate="assets/valoria/blockstates/amber_ore.json",
+        content={"variants": {"": [{"model": f"valoria:block/amber_ore{m}", **({"y": 180} if y else {})}
+                                   for m in ("", "_1", "_mirror", "_1_mirror") for y in (0, 1)]}},
+        models={"valoria:block/amber_ore": ("amber_overlay", "all"), "valoria:block/amber_ore_1": ("amber_1_overlay", "all"),
+                "valoria:block/amber_ore_mirror": ("amber_overlay", "mirrored"),
+                "valoria:block/amber_ore_1_mirror": ("amber_1_overlay", "mirrored")}),
+    "valoria_deepslate_amber": dict(
+        art="valoria", jars=["Valoria-1.20.1-1.1.3.jar"], blockstate="assets/valoria/blockstates/deepslate_amber_ore.json",
+        content={"variants": {"": [{"model": f"valoria:block/deepslate_amber_ore{m}", **({"y": 180} if y else {})}
+                                   for m in ("", "_1", "_mirror", "_1_mirror") for y in (0, 1)]}},
+        models={"valoria:block/deepslate_amber_ore": ("amber_1_overlay", "all"),
+                "valoria:block/deepslate_amber_ore_1": ("amber_overlay", "all"),
+                "valoria:block/deepslate_amber_ore_mirror": ("amber_1_overlay", "mirrored"),
+                "valoria:block/deepslate_amber_ore_1_mirror": ("amber_overlay", "mirrored")}),
+    "valoria_cobalt": dict(
+        art="valoria", jars=["Valoria-1.20.1-1.1.3.jar"], blockstate="assets/valoria/blockstates/cobalt_ore.json",
+        content={"variants": {"": [{"model": f"valoria:block/cobalt_ore{m}", **({"y": 180} if y else {})}
+                                   for m in ("", "_mirrored") for y in (0, 1)]}},
+        models={"valoria:block/cobalt_ore": ("cobalt_overlay", "all"),
+                "valoria:block/cobalt_ore_mirrored": ("cobalt_overlay", "mirrored")}),
+    "valoria_deepslate_cobalt": dict(
+        art="valoria", jars=["Valoria-1.20.1-1.1.3.jar"], blockstate="assets/valoria/blockstates/deepslate_cobalt_ore.json",
+        content={"variants": {"": [{"model": f"valoria:block/deepslate_cobalt_ore{m}", **({"y": 180} if y else {})}
+                                   for m in ("", "_mirrored") for y in (0, 1)]}},
+        models={"valoria:block/deepslate_cobalt_ore": ("cobalt_overlay", "all"),
+                "valoria:block/deepslate_cobalt_ore_mirrored": ("cobalt_overlay", "mirrored")}),
     "simpleores_basalt_onyx": dict(
         art="simpleores", jars=["simpleores@1.20.1@fabric", "simpleores@26.3@neoforge"],
         blockstate="assets/simpleores/blockstates/basalt_onyx_ore.json",
@@ -1237,6 +1401,30 @@ CREDITS = {
     "clutter": ("Clutter", "EmilSG", "MIT", ()),
     "simpleores": ("SimpleOres", "AleXndrTheGr8st, Sinhika, Paint_Ninja; its Recontinued line by Paulem", "LGPL-3.0", ()),
     "the deep void": ("The Deep Void", "Sombrius", "MIT", ()),
+    "buddycards": ("Buddycards", "Wildcard", "All Rights Reserved, used with permission", ()),
+    "butchery": ("Butchery", "Jmods", "All Rights Reserved, used with permission", ()),
+    "create love and war": ("Create: Love and War", "slow_dreamer", "All Rights Reserved, used with permission", ()),
+    "create nuclear": ("Create Nuclear", "Create Nuclear team", "All Rights Reserved, used with permission", ()),
+    "darkblades": ("DarkBlades", "GamerPotion", "All Rights Reserved, used with permission", ()),
+    "divinerpg": ("DivineRPG", "the DivineRPG team", "custom licence, ore textures used with written permission", ()),
+    "enlightend": ("Enlightend", "MuffinsQw", "All Rights Reserved, used with permission", ()),
+    "fossils and archeology revival": ("Fossils and Archeology: Revival", "DDinoDan and the Fossils team",
+                                       "All Rights Reserved, used with permission",
+                                       ("https://modrinth.com/mod/fossils-and-archeology-revival",)),
+    "samurai dynasty": ("Samurai Dynasty", "VeroxUniverse", "LGPL-3.0, used with permission", ()),
+    "survival instinct": ("Survival Instinct", "Tohirogosu", "AFL-3.0, used with permission", ()),
+    "terramity": ("Terramity", "Aurukel", "All Rights Reserved, used with permission", ()),
+    "the box of horrors": ("The Box of Horrors", "Kuro Modding", "CC BY-NC 3.0, used with permission", ()),
+    "valoria": ("Valoria", "IriDark", "CC BY-NC 4.0, used with permission", ()),
+    "armageddon": ("Armageddon", "choup", "AFL-3.0, used with permission", ()),
+    "skys overworld netherite": ("Sky's Overworld Netherite", "SkyMods", "CC BY-NC 3.0, used with permission", ()),
+    "astral dimension": ("Astral Dimension", "Mr.Sculk", "AFL-3.0, used with permission", ()),
+    "deep aether": ("Deep Aether", "Team Razor", "All Rights Reserved, used with permission", ()),
+    "macabre call of false prophets": ("Macabre: Call of False Prophets", "Pixelgeist666", "AFL-3.0, used with permission", ()),
+    "the midnight": ("The Midnight", "Cipher Zero X, Jonathing and the Midnight team", "All Rights Reserved, used with permission", ()),
+    "mofus better end mofus broken constellation": ("Mofu's Better End", "chann", "AFL-3.0, used with permission", ()),
+    "natures spirit": ("Nature's Spirit", "Team Hibiscus", "All Rights Reserved; its chert coal is the game's coal ore shapes, reshaded", ()),
+    "randomium ore": ("Randomium", "Mehvahdjukaar, Plantkillable", "All Rights Reserved, used with permission", ()),
     "elemental craft": ("Elemental Craft", "Sirttas", "LGPL-2.1", ()),
     "alexs caves": ("Alex's Caves", "Alexthe668, Noonyeyz", "LGPL-3.0", ()),
     "basic end ores": ("Basic End Ores", "cScotPlay", "MIT", ()),
@@ -1324,7 +1512,7 @@ def write_art_notice(out_dir):
                 art = "meadow"
             if art is None:
                 art = next((spec["art"] for name, spec in BLOCKSTATE_GLOW.items()
-                            if re.fullmatch(rf"{name}_\d+_overlay", stem)), None)
+                            if re.fullmatch(rf"{name}_\d+(_top)?_overlay", stem)), None)
             if art is None:
                 sys.exit(f"{filename}: no family or whole-block glow claims it, so its credit is unknown")
             if art == "vanilla":
@@ -1864,9 +2052,11 @@ PIECED_TILES = [
 BORDER_LIFT = 0.05
 
 
-def lifted_cube(lift=BORDER_LIFT):
-    """cube_all's single element, grown by `lift` on every side, faces still culled as cube_all."""
-    faces = {side: {"texture": "#all", "cullface": side, "uv": [0, 0, 16, 16]}
+def lifted_cube(lift=BORDER_LIFT, column=False):
+    """cube_all's single element, grown by `lift` on every side, faces still culled as cube_all. column: the
+    top and bottom read #end and the sides #side, as cube_column."""
+    faces = {side: {"texture": ("#end" if side in ("up", "down") else "#side") if column else "#all",
+                    "cullface": side, "uv": [0, 0, 16, 16]}
              for side in ("down", "up", "north", "south", "west", "east")}
     return [{"from": [-lift] * 3, "to": [16 + lift] * 3, "faces": faces}]
 
@@ -2260,6 +2450,30 @@ def verify_blockstate_glow():
                 sys.exit(f"{name}: the blockstate names {sorted(models)}, the glow covers {sorted(spec['models'])}")
 
 
+# Seamless Ores' own variants of an ore drawn two ways (Valoria's amber): each picks one of its models at random, the
+# "_alt1" ones wearing the second drawing, so their glow goes through BLOCKSTATE_GLOW as well, one entry per variant,
+# read from the mod's built blockstate. Ore key -> (art folder, {model suffix: overlay}). Seamless Ores mirrors only
+# the stone of a mirrored model, never the ore, so every glow covers the whole cube unmirrored.
+SO_ALT_GLOW = {"valoria_amber": ("valoria", {"": "amber_overlay", "_alt1": "amber_1_overlay"})}
+
+
+def add_so_blockstate_glow():
+    for _host, key, block, tree in so_variants():
+        if key not in SO_ALT_GLOW:
+            continue
+        art, arts = SO_ALT_GLOW[key]
+        path = block.split(":")[1]
+        rel = f"assets/{MOD_NAMESPACE}/blockstates/{path}.json"
+        content = json.load(open(os.path.join(tree, "resources", *rel.split("/")), encoding="utf-8"))
+        models = {v["model"] for entries in content["variants"].values()
+                  for v in (entries if isinstance(entries, list) else [entries])}
+        glow = {}
+        for model in sorted(models):
+            suffix = "_alt1" if model.endswith("_alt1") else ""
+            glow[model] = (arts[suffix], "all")
+        BLOCKSTATE_GLOW[f"so_{path}"] = dict(art=art, jars=[], blockstate=rel, content=content, models=glow)
+
+
 SIDE_FACES = ("north", "south", "west", "east")
 
 
@@ -2271,13 +2485,22 @@ def build_blockstate_glow(out_dir, tex_dir):
         swap = {}
         for i, (model, (art, faces)) in enumerate(spec["models"].items()):
             texture = f"{name}_{i}_overlay"
-            source = os.path.join(art_dir("overlays", spec["art"]), f"{art}.png")
-            if not os.path.exists(source):
-                sys.exit(f"Missing art: {source}")
-            write_plain_glow(source, os.path.join(tex_dir, f"{texture}.png"))
+            # faces "column": art is a (side, end) pair, the end drawn on the top and bottom
+            for stem, out in ((art, texture),) if faces != "column" else ((art[0], texture), (art[1], f"{name}_{i}_top_overlay")):
+                source = os.path.join(art_dir("overlays", spec["art"]), f"{stem}.png")
+                if not os.path.exists(source):
+                    sys.exit(f"Missing art: {source}")
+                write_plain_glow(source, os.path.join(tex_dir, f"{out}.png"))
             layer = {"loader": "fusion:model", "type": "base", "textures": {"all": f"{PACK_NAMESPACE}:block/{texture}"}}
             if faces == "all":
                 layer["parent"] = "block/cube_all"
+            elif faces == "mirrored":
+                # the mod's model mirrors its texture (cube_mirrored_all): the glow is mirrored with it
+                layer["parent"] = "minecraft:block/cube_mirrored_all"
+            elif faces == "column":
+                layer["parent"] = "block/cube_column"
+                layer["textures"] = {"side": f"{PACK_NAMESPACE}:block/{texture}",
+                                     "end": f"{PACK_NAMESPACE}:block/{name}_{i}_top_overlay"}
             else:
                 layer["parent"] = "block/block"
                 layer["textures"]["particle"] = layer["textures"]["all"]
@@ -2374,7 +2597,11 @@ def build(variant, spec, out_dir=None, package=True):
         if ONLY is not None and family not in ONLY:
             continue
         targets = family_targets(family)
-        if not targets:
+        # A `top_of` family only draws the top and bottom of a column ore (Sky's Overworld Netherite): its
+        # textures are read by the family it tops, which appends them; it has no targets of its own.
+        top_of = FAMILIES[family].get("top_of")
+        top = FAMILIES[family].get("top")
+        if not targets and not top_of:
             print(f"  !! {family}: no targets - skipped")
             continue
         border_only = FAMILIES[family].get("border_only", False)
@@ -2460,6 +2687,10 @@ def build(variant, spec, out_dir=None, package=True):
                 "parent": "block/cube_all",
                 "textures": {"all": f"{PACK_NAMESPACE}:block/{texture}"},
             }
+            if top:
+                glow_model["parent"] = "block/cube_column"
+                glow_model["textures"] = {"side": f"{PACK_NAMESPACE}:block/{texture}",
+                                          "end": f"{PACK_NAMESPACE}:block/{top}_overlay"}
             write_json(os.path.join(out_dir, "assets", PACK_NAMESPACE, "models", "block",
                                     f"{texture}.json"), glow_model)
             appended.append(f"{PACK_NAMESPACE}:block/{texture}")
@@ -2525,6 +2756,14 @@ def build(variant, spec, out_dir=None, package=True):
             if border_glint:
                 border_model["elements"] = lifted_cube()
                 border_model["textures"]["particle"] = border_model["textures"]["all"]
+            if top:
+                side = border_model["textures"]["all"]
+                end = f"{PACK_NAMESPACE}:block/{top}_border" if split else f"{PACK_NAMESPACE}:block/{top}_overlay"
+                border_model["parent"] = "block/cube_column"
+                border_model["textures"] = {"side": side, "end": end}
+                if border_glint:
+                    border_model["elements"] = lifted_cube(column=True)
+                    border_model["textures"]["particle"] = side
             write_json(os.path.join(out_dir, "assets", PACK_NAMESPACE, "models", "block",
                                     f"{texture}.json"), border_model)
             appended.append(f"{PACK_NAMESPACE}:block/{texture}")
@@ -2547,6 +2786,9 @@ def build(variant, spec, out_dir=None, package=True):
             "ignore_missing_targets": True,
         }
         check_fusion_modifier_keys(modifier)
+        if top_of:
+            print(f"  {family:<12}  the top of {top_of}")
+            continue
         write_json(os.path.join(out_dir, "assets", PACK_NAMESPACE, "fusion", "model_modifiers", "blocks",
                                 f"{family}.json"), modifier)
 
@@ -2849,6 +3091,7 @@ def main():
     warn_if_overlays_drifted()
     verify_salt_against_meadow()
     verify_blockstate_glow()
+    add_so_blockstate_glow()
     spec = layout()
     if not args.pack:
         build_combined(spec)
