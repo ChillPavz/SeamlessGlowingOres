@@ -254,6 +254,7 @@ Used with permission (credit wherever credits appear):
 
 | Mod | Granted by |
 |---|---|
+| [Fossils and Archeology: Revival](https://modrinth.com/mod/fossils-and-archeology-revival) | DDinoDan and the Fossils team |
 | [Immersive Engineering](https://modrinth.com/mod/immersiveengineering) | BluSunrize |
 | [Let's Do Meadow](https://modrinth.com/mod/lets-do-meadow) (alpine salt glow; the salt outline is original) | Satisfy |
 | Malum | Sammy Semicolon |
