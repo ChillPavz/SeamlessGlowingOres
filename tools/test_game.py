@@ -61,6 +61,10 @@ def buttons():
 
 
 def click(name):
+    for _ in range(20):
+        if name in buttons():
+            break
+        time.sleep(.2)  # The page may still be opening.
     ctl('click', name)
     time.sleep(.3)
 
@@ -71,7 +75,13 @@ def choose(look):
     want = {'border': 'On' if words[0] == 'border' else 'Off', 'strength': 'Subtle' if 'subtle' in words else 'Regular',
             'glint': 'On' if 'animated' in words else 'Off'}
     ctl('options')
-    click('resource-packs')
+    for _ in range(5):
+        click('resource-packs')
+        if 'button-0' in buttons():
+            break
+        time.sleep(.5)  # A click right after the page opened can be lost.
+        if 'button-0' in buttons():
+            break
     click('button-0')
     for name, value in want.items():
         for _ in range(3):
