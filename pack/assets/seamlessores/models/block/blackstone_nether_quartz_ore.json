@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/nether_quartz",
+  "textures": {
+    "particle": "minecraft:block/blackstone",
+    "side": "minecraft:block/blackstone",
+    "end": "minecraft:block/blackstone_top"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "fusion": {
+    "type": "connecting",
+    "layout": "pieced",
+    "connections": [
+      {
+        "type": "match_block",
+        "blocks": [
+          "minecraft:diamond_ore",
+          "minecraft:deepslate_diamond_ore",
+          "seamlessores:granite_diamond_ore",
+          "seamlessores:diorite_diamond_ore",
+          "seamlessores:andesite_diamond_ore",
+          "seamlessores:tuff_diamond_ore",
+          "seamlessores:dripstone_diamond_ore"
+        ],
+        "ignore_missing": true
+      }
+    ]
+  },
+  "animation": {
+    "width": 80,
+    "height": 16,
+    "frametime": 2,
+    "frames": [
+      {
+        "index": 0,
+        "time": 40
+      },
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  }
+}

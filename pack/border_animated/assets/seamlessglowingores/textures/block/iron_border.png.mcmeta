@@ -1,0 +1,45 @@
+{
+  "fusion": {
+    "type": "connecting",
+    "layout": "pieced",
+    "connections": [
+      {
+        "type": "match_block",
+        "blocks": [
+          "minecraft:iron_ore",
+          "minecraft:deepslate_iron_ore",
+          "seamlessores:granite_iron_ore",
+          "seamlessores:diorite_iron_ore",
+          "seamlessores:andesite_iron_ore",
+          "seamlessores:tuff_iron_ore",
+          "seamlessores:dripstone_iron_ore",
+          "seamlessores:cinnabar_iron_ore"
+        ],
+        "ignore_missing": true
+      }
+    ]
+  },
+  "animation": {
+    "width": 80,
+    "height": 16,
+    "frametime": 2,
+    "frames": [
+      {
+        "index": 0,
+        "time": 40
+      },
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  }
+}

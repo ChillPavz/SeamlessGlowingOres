@@ -1,0 +1,8 @@
+{
+  "parent": "seamlessglowingores:block/copper_item",
+  "textures": {
+    "particle": "minecraft:block/deepslate_copper_ore",
+    "side": "minecraft:block/deepslate_copper_ore",
+    "end": "minecraft:block/deepslate_copper_ore"
+  }
+}

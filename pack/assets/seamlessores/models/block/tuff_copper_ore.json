@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/copper",
+  "textures": {
+    "particle": "minecraft:block/tuff",
+    "side": "minecraft:block/tuff",
+    "end": "minecraft:block/tuff"
+  }
+}

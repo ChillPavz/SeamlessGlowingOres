@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/iron",
+  "textures": {
+    "particle": "minecraft:block/iron_ore",
+    "side": "minecraft:block/iron_ore",
+    "end": "minecraft:block/iron_ore"
+  }
+}

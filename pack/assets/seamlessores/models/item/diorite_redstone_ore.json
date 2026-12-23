@@ -1,0 +1,8 @@
+{
+  "parent": "seamlessglowingores:block/redstone_item",
+  "textures": {
+    "particle": "minecraft:block/diorite",
+    "side": "minecraft:block/diorite",
+    "end": "minecraft:block/diorite"
+  }
+}

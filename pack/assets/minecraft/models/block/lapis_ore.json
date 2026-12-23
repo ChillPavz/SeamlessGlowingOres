@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/lapis",
+  "textures": {
+    "particle": "minecraft:block/lapis_ore",
+    "side": "minecraft:block/lapis_ore",
+    "end": "minecraft:block/lapis_ore"
+  }
+}

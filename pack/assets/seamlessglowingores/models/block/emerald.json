@@ -1,0 +1,1772 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "ore": "minecraft:block/emerald_ore",
+    "border": "seamlessglowingores:block/emerald_border"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#end",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#end",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#side",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#side",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#side",
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#side",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        -0.01,
+        3
+      ],
+      "to": [
+        13,
+        -0.01,
+        5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            8,
+            11,
+            13,
+            13
+          ],
+          "texture": "#ore",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        5,
+        -0.01,
+        8
+      ],
+      "to": [
+        8,
+        -0.01,
+        11
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#ore",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        13,
+        -0.01,
+        7
+      ],
+      "to": [
+        15,
+        -0.01,
+        9
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            13,
+            7,
+            15,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        10,
+        -0.01,
+        12
+      ],
+      "to": [
+        12,
+        -0.01,
+        14
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            10,
+            2,
+            12,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        4,
+        -0.01,
+        1
+      ],
+      "to": [
+        6,
+        -0.01,
+        3
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            4,
+            13,
+            6,
+            15
+          ],
+          "texture": "#ore",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        2,
+        -0.01,
+        12
+      ],
+      "to": [
+        4,
+        -0.01,
+        14
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        1,
+        -0.01,
+        6
+      ],
+      "to": [
+        3,
+        -0.01,
+        8
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            1,
+            8,
+            3,
+            10
+          ],
+          "texture": "#ore",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        4,
+        -0.01,
+        7
+      ],
+      "to": [
+        5,
+        -0.01,
+        10
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            4,
+            6,
+            5,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        9,
+        -0.01,
+        5
+      ],
+      "to": [
+        11,
+        -0.01,
+        6
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            9,
+            10,
+            11,
+            11
+          ],
+          "texture": "#ore",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        10,
+        -0.01,
+        2
+      ],
+      "to": [
+        11,
+        -0.01,
+        3
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            10,
+            13,
+            11,
+            14
+          ],
+          "texture": "#ore",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        5,
+        -0.01,
+        7
+      ],
+      "to": [
+        6,
+        -0.01,
+        8
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            5,
+            8,
+            6,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "down"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        8,
+        16.01,
+        11
+      ],
+      "to": [
+        13,
+        16.01,
+        13
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            8,
+            11,
+            13,
+            13
+          ],
+          "texture": "#ore",
+          "cullface": "up"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        5,
+        16.01,
+        5
+      ],
+      "to": [
+        8,
+        16.01,
+        8
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#ore",
+          "cullface": "up"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        13,
+        16.01,
+        7
+      ],
+      "to": [
+        15,
+        16.01,
+        9
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            13,
+            7,
+            15,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "up"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        10,
+        16.01,
+        2
+      ],
+      "to": [
+        12,
+        16.01,
+        4
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            10,
+            2,
+            12,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "up"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        4,
+        16.01,
+        13
+      ],
+      "to": [
+        6,
+        16.01,
+        15
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            13,
+            6,
+            15
+          ],
+          "texture": "#ore",
+          "cullface": "up"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        2,
+        16.01,
+        2
+      ],
+      "to": [
+        4,
+        16.01,
+        4
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "up"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        1,
+        16.01,
+        8
+      ],
+      "to": [
+        3,
+        16.01,
+        10
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            1,
+            8,
+            3,
+            10
+          ],
+          "texture": "#ore",
+          "cullface": "up"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        4,
+        16.01,
+        6
+      ],
+      "to": [
+        5,
+        16.01,
+        9
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            6,
+            5,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "up"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        9,
+        16.01,
+        10
+      ],
+      "to": [
+        11,
+        16.01,
+        11
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            9,
+            10,
+            11,
+            11
+          ],
+          "texture": "#ore",
+          "cullface": "up"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        10,
+        16.01,
+        13
+      ],
+      "to": [
+        11,
+        16.01,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            10,
+            13,
+            11,
+            14
+          ],
+          "texture": "#ore",
+          "cullface": "up"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        5,
+        16.01,
+        8
+      ],
+      "to": [
+        6,
+        16.01,
+        9
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            5,
+            8,
+            6,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "up"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        3,
+        3,
+        -0.01
+      ],
+      "to": [
+        8,
+        5,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            11,
+            13,
+            13
+          ],
+          "texture": "#ore",
+          "cullface": "north"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        8,
+        8,
+        -0.01
+      ],
+      "to": [
+        11,
+        11,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#ore",
+          "cullface": "north"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        1,
+        7,
+        -0.01
+      ],
+      "to": [
+        3,
+        9,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            13,
+            7,
+            15,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "north"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        4,
+        12,
+        -0.01
+      ],
+      "to": [
+        6,
+        14,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            2,
+            12,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "north"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        10,
+        1,
+        -0.01
+      ],
+      "to": [
+        12,
+        3,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            13,
+            6,
+            15
+          ],
+          "texture": "#ore",
+          "cullface": "north"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        12,
+        12,
+        -0.01
+      ],
+      "to": [
+        14,
+        14,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "north"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        13,
+        6,
+        -0.01
+      ],
+      "to": [
+        15,
+        8,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            8,
+            3,
+            10
+          ],
+          "texture": "#ore",
+          "cullface": "north"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        11,
+        7,
+        -0.01
+      ],
+      "to": [
+        12,
+        10,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            6,
+            5,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "north"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        5,
+        5,
+        -0.01
+      ],
+      "to": [
+        7,
+        6,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            10,
+            11,
+            11
+          ],
+          "texture": "#ore",
+          "cullface": "north"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        5,
+        2,
+        -0.01
+      ],
+      "to": [
+        6,
+        3,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            13,
+            11,
+            14
+          ],
+          "texture": "#ore",
+          "cullface": "north"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        10,
+        7,
+        -0.01
+      ],
+      "to": [
+        11,
+        8,
+        -0.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            8,
+            6,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "north"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        8,
+        3,
+        16.01
+      ],
+      "to": [
+        13,
+        5,
+        16.01
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            8,
+            11,
+            13,
+            13
+          ],
+          "texture": "#ore",
+          "cullface": "south"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        5,
+        8,
+        16.01
+      ],
+      "to": [
+        8,
+        11,
+        16.01
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#ore",
+          "cullface": "south"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        13,
+        7,
+        16.01
+      ],
+      "to": [
+        15,
+        9,
+        16.01
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            13,
+            7,
+            15,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "south"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        10,
+        12,
+        16.01
+      ],
+      "to": [
+        12,
+        14,
+        16.01
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            10,
+            2,
+            12,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "south"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        4,
+        1,
+        16.01
+      ],
+      "to": [
+        6,
+        3,
+        16.01
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            4,
+            13,
+            6,
+            15
+          ],
+          "texture": "#ore",
+          "cullface": "south"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        2,
+        12,
+        16.01
+      ],
+      "to": [
+        4,
+        14,
+        16.01
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "south"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        1,
+        6,
+        16.01
+      ],
+      "to": [
+        3,
+        8,
+        16.01
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            1,
+            8,
+            3,
+            10
+          ],
+          "texture": "#ore",
+          "cullface": "south"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        4,
+        7,
+        16.01
+      ],
+      "to": [
+        5,
+        10,
+        16.01
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            4,
+            6,
+            5,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "south"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        9,
+        5,
+        16.01
+      ],
+      "to": [
+        11,
+        6,
+        16.01
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            9,
+            10,
+            11,
+            11
+          ],
+          "texture": "#ore",
+          "cullface": "south"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        10,
+        2,
+        16.01
+      ],
+      "to": [
+        11,
+        3,
+        16.01
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            10,
+            13,
+            11,
+            14
+          ],
+          "texture": "#ore",
+          "cullface": "south"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        5,
+        7,
+        16.01
+      ],
+      "to": [
+        6,
+        8,
+        16.01
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            5,
+            8,
+            6,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "south"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.01,
+        3,
+        8
+      ],
+      "to": [
+        -0.01,
+        5,
+        13
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            8,
+            11,
+            13,
+            13
+          ],
+          "texture": "#ore",
+          "cullface": "west"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.01,
+        8,
+        5
+      ],
+      "to": [
+        -0.01,
+        11,
+        8
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#ore",
+          "cullface": "west"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.01,
+        7,
+        13
+      ],
+      "to": [
+        -0.01,
+        9,
+        15
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            13,
+            7,
+            15,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "west"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.01,
+        12,
+        10
+      ],
+      "to": [
+        -0.01,
+        14,
+        12
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            10,
+            2,
+            12,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "west"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.01,
+        1,
+        4
+      ],
+      "to": [
+        -0.01,
+        3,
+        6
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            4,
+            13,
+            6,
+            15
+          ],
+          "texture": "#ore",
+          "cullface": "west"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.01,
+        12,
+        2
+      ],
+      "to": [
+        -0.01,
+        14,
+        4
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "west"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.01,
+        6,
+        1
+      ],
+      "to": [
+        -0.01,
+        8,
+        3
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            1,
+            8,
+            3,
+            10
+          ],
+          "texture": "#ore",
+          "cullface": "west"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.01,
+        7,
+        4
+      ],
+      "to": [
+        -0.01,
+        10,
+        5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            4,
+            6,
+            5,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "west"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.01,
+        5,
+        9
+      ],
+      "to": [
+        -0.01,
+        6,
+        11
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            9,
+            10,
+            11,
+            11
+          ],
+          "texture": "#ore",
+          "cullface": "west"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.01,
+        2,
+        10
+      ],
+      "to": [
+        -0.01,
+        3,
+        11
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            10,
+            13,
+            11,
+            14
+          ],
+          "texture": "#ore",
+          "cullface": "west"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.01,
+        7,
+        5
+      ],
+      "to": [
+        -0.01,
+        8,
+        6
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            5,
+            8,
+            6,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "west"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.01,
+        3,
+        3
+      ],
+      "to": [
+        16.01,
+        5,
+        8
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            8,
+            11,
+            13,
+            13
+          ],
+          "texture": "#ore",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.01,
+        8,
+        8
+      ],
+      "to": [
+        16.01,
+        11,
+        11
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#ore",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.01,
+        7,
+        1
+      ],
+      "to": [
+        16.01,
+        9,
+        3
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            13,
+            7,
+            15,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.01,
+        12,
+        4
+      ],
+      "to": [
+        16.01,
+        14,
+        6
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            10,
+            2,
+            12,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.01,
+        1,
+        10
+      ],
+      "to": [
+        16.01,
+        3,
+        12
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            4,
+            13,
+            6,
+            15
+          ],
+          "texture": "#ore",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.01,
+        12,
+        12
+      ],
+      "to": [
+        16.01,
+        14,
+        14
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "texture": "#ore",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.01,
+        6,
+        13
+      ],
+      "to": [
+        16.01,
+        8,
+        15
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            1,
+            8,
+            3,
+            10
+          ],
+          "texture": "#ore",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.01,
+        7,
+        11
+      ],
+      "to": [
+        16.01,
+        10,
+        12
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            4,
+            6,
+            5,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.01,
+        5,
+        5
+      ],
+      "to": [
+        16.01,
+        6,
+        7
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            9,
+            10,
+            11,
+            11
+          ],
+          "texture": "#ore",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.01,
+        2,
+        5
+      ],
+      "to": [
+        16.01,
+        3,
+        6
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            10,
+            13,
+            11,
+            14
+          ],
+          "texture": "#ore",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        16.01,
+        7,
+        10
+      ],
+      "to": [
+        16.01,
+        8,
+        11
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            5,
+            8,
+            6,
+            9
+          ],
+          "texture": "#ore",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    },
+    {
+      "from": [
+        -0.02,
+        -0.02,
+        -0.02
+      ],
+      "to": [
+        16.02,
+        16.02,
+        16.02
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#border",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#border",
+          "cullface": "up"
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#border",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#border",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#border",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#border",
+          "cullface": "east"
+        }
+      },
+      "light_emission": 15
+    }
+  ]
+}

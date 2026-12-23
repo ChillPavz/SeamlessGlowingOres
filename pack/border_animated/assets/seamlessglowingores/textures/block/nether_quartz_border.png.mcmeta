@@ -1,0 +1,40 @@
+{
+  "fusion": {
+    "type": "connecting",
+    "layout": "pieced",
+    "connections": [
+      {
+        "type": "match_block",
+        "blocks": [
+          "minecraft:nether_quartz_ore",
+          "seamlessores:basalt_nether_quartz_ore",
+          "seamlessores:blackstone_nether_quartz_ore"
+        ],
+        "ignore_missing": true
+      }
+    ]
+  },
+  "animation": {
+    "width": 80,
+    "height": 16,
+    "frametime": 2,
+    "frames": [
+      {
+        "index": 0,
+        "time": 40
+      },
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  }
+}

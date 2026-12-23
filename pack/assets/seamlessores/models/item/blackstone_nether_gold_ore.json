@@ -1,0 +1,8 @@
+{
+  "parent": "seamlessglowingores:block/nether_gold_item",
+  "textures": {
+    "particle": "minecraft:block/blackstone",
+    "side": "minecraft:block/blackstone",
+    "end": "minecraft:block/blackstone_top"
+  }
+}

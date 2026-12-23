@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/diamond",
+  "textures": {
+    "particle": "minecraft:block/diorite",
+    "side": "minecraft:block/diorite",
+    "end": "minecraft:block/diorite"
+  }
+}

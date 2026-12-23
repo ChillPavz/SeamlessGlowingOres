@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/gold",
+  "textures": {
+    "particle": "minecraft:block/andesite",
+    "side": "minecraft:block/andesite",
+    "end": "minecraft:block/andesite"
+  }
+}

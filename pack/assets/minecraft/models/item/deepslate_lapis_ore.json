@@ -1,0 +1,8 @@
+{
+  "parent": "seamlessglowingores:block/lapis_item",
+  "textures": {
+    "particle": "minecraft:block/deepslate_lapis_ore",
+    "side": "minecraft:block/deepslate_lapis_ore",
+    "end": "minecraft:block/deepslate_lapis_ore"
+  }
+}

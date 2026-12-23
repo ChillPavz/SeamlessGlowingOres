@@ -1,0 +1,22 @@
+{
+  "fusion": {
+    "type": "connecting",
+    "layout": "pieced",
+    "connections": [
+      {
+        "type": "match_block",
+        "blocks": [
+          "minecraft:gold_ore",
+          "minecraft:deepslate_gold_ore",
+          "seamlessores:granite_gold_ore",
+          "seamlessores:diorite_gold_ore",
+          "seamlessores:andesite_gold_ore",
+          "seamlessores:tuff_gold_ore",
+          "seamlessores:dripstone_gold_ore",
+          "seamlessores:cinnabar_gold_ore"
+        ],
+        "ignore_missing": true
+      }
+    ]
+  }
+}

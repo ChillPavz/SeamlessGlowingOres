@@ -1,0 +1,8 @@
+{
+  "parent": "seamlessglowingores:block/copper_item",
+  "textures": {
+    "particle": "minecraft:block/tuff",
+    "side": "minecraft:block/tuff",
+    "end": "minecraft:block/tuff"
+  }
+}

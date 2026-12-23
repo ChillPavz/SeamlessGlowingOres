@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/gold",
+  "textures": {
+    "particle": "minecraft:block/gold_ore",
+    "side": "minecraft:block/gold_ore",
+    "end": "minecraft:block/gold_ore"
+  }
+}

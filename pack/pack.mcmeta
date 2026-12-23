@@ -1,0 +1,81 @@
+{
+  "pack": {
+    "description": "Every ore glows, with a border that joins up.",
+    "min_format": 88,
+    "max_format": 999
+  },
+  "overlays": {
+    "entries": [
+      {
+        "formats": [
+          0,
+          0
+        ],
+        "min_format": 0,
+        "max_format": 0,
+        "directory": "border_animated",
+        "polytone_condition": "config('seamlessglowingores:border') && config('seamlessglowingores:strength') == 'Regular' && config('seamlessglowingores:animated')"
+      },
+      {
+        "formats": [
+          0,
+          0
+        ],
+        "min_format": 0,
+        "max_format": 0,
+        "directory": "border_subtle",
+        "polytone_condition": "config('seamlessglowingores:border') && config('seamlessglowingores:strength') == 'Subtle' && !config('seamlessglowingores:animated')"
+      },
+      {
+        "formats": [
+          0,
+          0
+        ],
+        "min_format": 0,
+        "max_format": 0,
+        "directory": "border_subtle_animated",
+        "polytone_condition": "config('seamlessglowingores:border') && config('seamlessglowingores:strength') == 'Subtle' && config('seamlessglowingores:animated')"
+      },
+      {
+        "formats": [
+          0,
+          0
+        ],
+        "min_format": 0,
+        "max_format": 0,
+        "directory": "glow",
+        "polytone_condition": "!config('seamlessglowingores:border') && config('seamlessglowingores:strength') == 'Regular' && !config('seamlessglowingores:animated')"
+      },
+      {
+        "formats": [
+          0,
+          0
+        ],
+        "min_format": 0,
+        "max_format": 0,
+        "directory": "glow_animated",
+        "polytone_condition": "!config('seamlessglowingores:border') && config('seamlessglowingores:strength') == 'Regular' && config('seamlessglowingores:animated')"
+      },
+      {
+        "formats": [
+          0,
+          0
+        ],
+        "min_format": 0,
+        "max_format": 0,
+        "directory": "glow_subtle",
+        "polytone_condition": "!config('seamlessglowingores:border') && config('seamlessglowingores:strength') == 'Subtle' && !config('seamlessglowingores:animated')"
+      },
+      {
+        "formats": [
+          0,
+          0
+        ],
+        "min_format": 0,
+        "max_format": 0,
+        "directory": "glow_subtle_animated",
+        "polytone_condition": "!config('seamlessglowingores:border') && config('seamlessglowingores:strength') == 'Subtle' && config('seamlessglowingores:animated')"
+      }
+    ]
+  }
+}

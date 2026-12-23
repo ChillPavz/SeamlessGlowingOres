@@ -1,0 +1,8 @@
+{
+  "parent": "seamlessglowingores:block/redstone_item",
+  "textures": {
+    "particle": "minecraft:block/andesite",
+    "side": "minecraft:block/andesite",
+    "end": "minecraft:block/andesite"
+  }
+}

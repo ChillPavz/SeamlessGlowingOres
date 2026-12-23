@@ -1,0 +1,22 @@
+{
+  "fusion": {
+    "type": "connecting",
+    "layout": "pieced",
+    "connections": [
+      {
+        "type": "match_block",
+        "blocks": [
+          "minecraft:redstone_ore",
+          "minecraft:deepslate_redstone_ore",
+          "seamlessores:granite_redstone_ore",
+          "seamlessores:diorite_redstone_ore",
+          "seamlessores:andesite_redstone_ore",
+          "seamlessores:tuff_redstone_ore",
+          "seamlessores:dripstone_redstone_ore",
+          "seamlessores:cinnabar_redstone_ore"
+        ],
+        "ignore_missing": true
+      }
+    ]
+  }
+}

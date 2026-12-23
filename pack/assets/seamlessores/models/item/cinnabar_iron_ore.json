@@ -1,0 +1,8 @@
+{
+  "parent": "seamlessglowingores:block/iron_item",
+  "textures": {
+    "particle": "minecraft:block/cinnabar",
+    "side": "minecraft:block/cinnabar",
+    "end": "minecraft:block/cinnabar"
+  }
+}

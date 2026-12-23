@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/redstone",
+  "textures": {
+    "particle": "minecraft:block/deepslate_redstone_ore",
+    "side": "minecraft:block/deepslate_redstone_ore",
+    "end": "minecraft:block/deepslate_redstone_ore"
+  }
+}

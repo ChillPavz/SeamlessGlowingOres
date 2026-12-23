@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/gold",
+  "textures": {
+    "particle": "minecraft:block/deepslate_gold_ore",
+    "side": "minecraft:block/deepslate_gold_ore",
+    "end": "minecraft:block/deepslate_gold_ore"
+  }
+}

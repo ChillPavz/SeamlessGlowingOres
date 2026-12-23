@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/gold",
+  "textures": {
+    "particle": "minecraft:block/cinnabar",
+    "side": "minecraft:block/cinnabar",
+    "end": "minecraft:block/cinnabar"
+  }
+}

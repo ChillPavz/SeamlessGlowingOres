@@ -1,0 +1,8 @@
+{
+  "config.seamlessglowingores.border": "Border",
+  "config.seamlessglowingores.border.tooltip": "A bright outline around each vein, joined across its blocks.",
+  "config.seamlessglowingores.strength": "Strength",
+  "config.seamlessglowingores.strength.tooltip": "Subtle glows at half strength.",
+  "config.seamlessglowingores.animated": "Glint",
+  "config.seamlessglowingores.animated.tooltip": "A shine runs over the ores every few seconds."
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "seamlessglowingores:block/coal_item",
+  "textures": {
+    "particle": "minecraft:block/granite",
+    "side": "minecraft:block/granite",
+    "end": "minecraft:block/granite"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/copper",
+  "textures": {
+    "particle": "minecraft:block/deepslate_copper_ore",
+    "side": "minecraft:block/deepslate_copper_ore",
+    "end": "minecraft:block/deepslate_copper_ore"
+  }
+}

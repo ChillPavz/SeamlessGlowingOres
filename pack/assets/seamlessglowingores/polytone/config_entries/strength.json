@@ -1,0 +1,8 @@
+{
+  "default_value": "Regular",
+  "allowed_values": [
+    "Regular",
+    "Subtle"
+  ],
+  "display_order": 1
+}

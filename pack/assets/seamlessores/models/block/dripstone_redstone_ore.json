@@ -1,0 +1,10 @@
+{
+  "loader": "fusion:model",
+  "type": "connecting",
+  "parent": "seamlessglowingores:block/redstone",
+  "textures": {
+    "particle": "minecraft:block/dripstone_block",
+    "side": "minecraft:block/dripstone_block",
+    "end": "minecraft:block/dripstone_block"
+  }
+}
