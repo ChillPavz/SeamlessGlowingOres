@@ -135,9 +135,15 @@ def brightness(shown, pixels):
 def room():
     """A dark room around the block."""
     run('gamerule send_command_feedback false', 'gamemode spectator', 'tp @s 0.5 200 0.5')
-    ctl('wait', 40)
-    run('fill -9 199 -9 9 209 9 stone outline',
-        'fill -8 200 -8 8 208 8 air', 'time set midnight', 'gamerule advance_time false', 'weather clear')
+    for _ in range(10):
+        ctl('wait', 40)  # The chunks may still be loading, and a fill does nothing until they are.
+        run('fill -9 199 -9 9 209 9 stone outline', 'fill -8 200 -8 8 208 8 air', 'time set midnight',
+            'gamerule advance_time false', 'weather clear', 'kill @e[type=item_display]', 'setblock 0 202 3 stone')
+        ctl('camera', 'pose', *VIEWS['north'], '--fov', 50)
+        if max(sum(pixel) for row in settled() for pixel in row) < 100:
+            break
+    else:
+        raise SystemExit('the room does not get dark')
     ctl('options-set', 'chatVisibility', 2)
 
 
