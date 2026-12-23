@@ -21,7 +21,8 @@ copyright holder submits to Horizon's mod registry.
 ## What players may do
 
 Players may download the pack through Horizon and use it in their own game, and choose its look on its options
-page. Their copy is for their own use and may not be passed on.
+page. Their copy is for their own use and may not be passed on. As the LICENSE says, an unmodified copy may be
+included in a modpack.
 
 ## What stays reserved
 

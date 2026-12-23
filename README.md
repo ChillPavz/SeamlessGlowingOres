@@ -14,7 +14,7 @@ with a border that joins up across a vein, also between different stones.
 The game's 18 ore blocks, ancient debris as a whole and without a border, and the 47 ores of Seamless Ores
 in granite, diorite, andesite, tuff, dripstone, cinnabar, basalt and blackstone.
 
-**The pack holds no pictures of ores.** Its models light up parts of the ore textures the game is using. What
+**Apart from its icon, the pack holds no pictures of ores.** Its models light up parts of the ore textures the game is using. What
 it does hold is the borders and the glint, which are its own.
 
 ## Looks

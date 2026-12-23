@@ -317,6 +317,7 @@ def main():
     options()
     write('pack.mcmeta', {'pack': {'description': 'Every ore glows, with a border that joins up.',
                                    'min_format': 88, 'max_format': 999}, 'overlays': {'entries': entries}})
+    shutil.copyfile(os.path.join(ROOT, 'icon.png'), os.path.join(PACK, 'pack.png'))
     target = os.path.join(ROOT, 'build', 'SeamlessGlowingOres-Horizon.zip')
     os.makedirs(os.path.dirname(target), exist_ok=True)
     count = 0
