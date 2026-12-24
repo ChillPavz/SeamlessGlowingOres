@@ -163,7 +163,7 @@ def show(what, view, beside=None):
 
 SHADE = {'up': 1, 'down': .5, 'north': .8, 'south': .8, 'west': .6, 'east': .6}
 GAME = json.loads(os.environ.get('SGO_GAME_FILES', 'null')) or os.path.expandvars(
-    r'%APPDATA%\horizon-launcher\versions\nightly-2026-11-21-8f83e5c\.local\horizon-client\26.3')
+    r'%APPDATA%\horizon-launcher\versions\nightly-2026-12-23-fe2aeab\.local\horizon-client\26.4.1')
 
 
 def texture(name):

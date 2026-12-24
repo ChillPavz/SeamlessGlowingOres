@@ -5,7 +5,7 @@ with a border that joins up across a vein, also between different stones.
 
 | | |
 |---|---|
-| Horizon | Made for the 20 December 2026 nightly (`c666da0`), which plays Minecraft 26.3 |
+| Horizon | Made for the 23 December 2026 nightly (`fe2aeab`), which plays Minecraft 26.4.1 |
 | Dependencies | None. With Seamless Ores for Horizon installed, its ores glow too |
 | Licence | All Rights Reserved, with a written permission for Horizon, see [GRANT.md](GRANT.md) |
 
@@ -29,10 +29,10 @@ Three options, on the pack's page in **Options > Resource Packs**. A change show
 
 ## What was tested
 
-On Windows, in single player, with and without Seamless Ores for Horizon:
+On Windows, in single player, on Minecraft 26.4.1, with and without Seamless Ores for Horizon:
 
 - All eight looks on every ore: the still ones from all six sides, the ones with the glint from one side.
-- The border beside every ore block, and among random neighbours on all six sides for five of the ores.
+- The border beside every ore block, and among random neighbours on all six sides for four of the ores.
 - The ores as items, the options page, and switching looks while playing.
 
 Not tested: other Horizon versions, Linux, macOS, and use together with other resource packs or shaders.
