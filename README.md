@@ -17,3 +17,10 @@ Tested on Windows, in single player, on Minecraft 26.4.1, with and without Seaml
 Linux, macOS, shaders and other resource packs have not been tested.
 
 `py -3.14 tools/build.py` builds the pack.
+
+## Java edition
+
+The pack for Minecraft Java Edition covers the ores of 101 more mods. It is on
+[Modrinth](https://modrinth.com/resourcepack/seamless-glowing-ores) and
+[CurseForge](https://www.curseforge.com/minecraft/texture-packs/seamless-glowing-ores). This repository holds the
+Horizon edition only.
