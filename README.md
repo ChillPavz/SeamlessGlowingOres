@@ -5,7 +5,7 @@ dark, with an optional border that joins touching ores, also across different st
 
 | | |
 |---|---|
-| Horizon | Made for the 27 December 2026 nightly (`32847fd`), which plays Minecraft 26.4.1 |
+| Horizon | Made for the 29 December 2026 nightly (`fbf1ec3`), which plays Minecraft 26.4.1 |
 | Dependencies | None. With Seamless Ores for Horizon installed, its ores glow too |
 | Licence | All Rights Reserved, with a written permission for Horizon, see [GRANT.md](GRANT.md) |
 
