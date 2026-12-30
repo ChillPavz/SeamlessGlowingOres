@@ -1,7 +1,7 @@
 # Permission for the Horizon project
 
 Seamless Glowing Ores
-Copyright (c) 2026 chillpavz. All rights reserved.
+Copyright (c) 2026 ChillPavz. All rights reserved.
 
 The [LICENSE](LICENSE) reserves all rights. This page is the written permission it asks for, given by the
 copyright holder to the Horizon project (https://github.com/horizon-rust and https://gitlab.com/horizon-rust) for
